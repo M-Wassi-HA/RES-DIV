@@ -1,0 +1,59 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.d1{
+    background-color: orange;
+    border: 10px double rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 10px;
+}
+.d2{
+    background-color: rgb(255, 230, 0);
+    border: 10px double rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 10px;
+}
+.d3{
+    background-color: rgb(0, 238, 255);
+    border: 10px double rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 10px;
+}
+.d4{
+    background-color: rgb(255, 0, 200);
+    border: 10px double rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 10px;
+}
+.d5{
+    background-color: rgb(255, 94, 0);
+    border: 10px double rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 25px 10px;
+}
+
+
+
+
+/* ---- DESKTOP LAYOUT (Default) ---- */
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 5%;
+}
+
+/* ---- MOBILE LAYOUT (360px ke liye) ---- */
+@media (max-width: 635px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr); 
+        margin-top: 10%; /* Mobile par thoda top margin badha diya */
+    }
+}
